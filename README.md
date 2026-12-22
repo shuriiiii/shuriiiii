@@ -24,6 +24,6 @@ A "who should I sell to?" assistant for B2B sellers, built on India's official c
 - Rules live in code, not in the prompt
 - Results are measured, not eyeballed
 
-## 🐍 My contributions
+## 🕹️ My contributions
 
-![Snake eating my contribution graph](https://raw.githubusercontent.com/shuriiiii/shuriiiii/output/snake.svg)
+![Pac-Man eating my contribution graph](https://raw.githubusercontent.com/shuriiiii/shuriiiii/output/pacman.svg)
