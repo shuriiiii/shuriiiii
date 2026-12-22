@@ -27,6 +27,14 @@ A chat assistant that helps a telecom team find customers likely to leave, expla
 
 **ROC AUC 0.84** on held-out data, and **10/10** agent tests passed.
 
+## 💼 Experience
+
+### AI Automation Intern, Anugat AI
+*May 2026 – June 2026*
+
+- Built n8n workflows that automate sales-staff expense reimbursement, working out travel allowance from Google Maps API distance, mode of travel and government fuel-consumption data
+- Automated daily-allowance claims by reading invoices, matching amounts to the allowance and approving them for payment, replacing manual checking
+
 ## 🛠️ Skills
 
 **Languages**
